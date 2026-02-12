@@ -1,0 +1,26 @@
+
+
+# --- SISTEMA E PYTHON ---
+.venv/
+__pycache__/
+*.py[cod]
+
+# --- DIPENDENZE NODE ---
+node_modules/
+
+# --- PLAYWRIGHT REPORTS ---
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# --- DATI E FILE SCARICATI (Specifici del tuo progetto) ---
+Documenti_Scaricati/
+gare_appalto
+*.db
+*.sqlite
+*.sqlite3
+
+# --- EDITOR ---
+.vscode/
